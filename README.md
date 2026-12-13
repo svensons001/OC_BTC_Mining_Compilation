@@ -18,3 +18,7 @@ These components are maintained and versioned in separate repositories.
 
 - [ElectrumX server container](https://github.com/svensons001/electrumx-server-container) — standalone deployment wrapper with upstream provenance and MIT license.
 - [ElectrumX dashboard fork](https://github.com/svensons001/electrumx-dashboard) — Sven's fork of [Mirobit/electrumx-dashboard](https://github.com/Mirobit/electrumx-dashboard).
+
+---
+
+*Under construction*

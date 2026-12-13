@@ -1,8 +1,15 @@
 # OpenClaw BTC Mining Compilation
 
-## Related Libre Relay projects
+## Related projects
 
-These components are maintained and versioned in separate repositories:
+These components are maintained and versioned in separate repositories.
+
+### Libre Relay
 
 - [Libre Relay container](https://github.com/svensons001/libre-relay-container) — Docker build and Compose deployment for the Libre Relay node.
 - [Libre Relay dashboard](https://github.com/svensons001/libre-relay-dashboard) — read-only dashboard and host-side metrics collector.
+
+### Lightning
+
+- [Alby Hub container](https://github.com/svensons001/albyhub-lnd-container) — standalone Alby Hub deployment wrapper that connects to an existing LND node; it is not the LND implementation.
+- [Fir3trap LND dashboard](https://github.com/svensons001/fir3traps-dashboard) — separate dashboard for LND node status and wallet control.

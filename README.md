@@ -13,6 +13,7 @@ These components are maintained and versioned in separate repositories.
 
 - [Alby Hub container](https://github.com/svensons001/albyhub-lnd-container) — standalone Alby Hub deployment wrapper that connects to an existing LND node; it is not the LND implementation.
 - [Fir3trap LND dashboard](https://github.com/svensons001/fir3traps-dashboard) — separate dashboard for LND node status and wallet control.
+- [ThunderHub container base](https://github.com/svensons001/thunderhub-container) — minimal Compose starter for upstream ThunderHub, without production credentials or node data.
 
 ### ElectrumX
 

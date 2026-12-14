@@ -16,6 +16,10 @@ These components are maintained and versioned in separate repositories.
 - [ThunderHub container base](https://github.com/svensons001/thunderhub-container) — minimal Compose starter for upstream ThunderHub, without production credentials or node data.
 - [Ride The Lightning (RTL) container](https://github.com/svensons001/rtl-container) — Compose base for the upstream RTL web interface, without node credentials or channel data.
 
+### Mempool
+
+- [Mempool container](https://github.com/svensons001/mempool-container) — neutral Docker Compose deployment template for the upstream Mempool visualizer, with a separate MIT-licensed wrapper and no production credentials or node data.
+
 ### ElectrumX
 
 - [ElectrumX server container](https://github.com/svensons001/electrumx-server-container) — standalone deployment wrapper with upstream provenance and MIT license.

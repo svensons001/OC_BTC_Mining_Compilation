@@ -29,6 +29,10 @@ These components are maintained and versioned in separate repositories.
 - [ElectrumX server container](https://github.com/svensons001/electrumx-server-container) — standalone deployment wrapper with upstream provenance and MIT license.
 - [ElectrumX dashboard fork](https://github.com/svensons001/electrumx-dashboard) — Sven's fork of [Mirobit/electrumx-dashboard](https://github.com/Mirobit/electrumx-dashboard).
 
+### Android TV
+
+- [Firetraps SHIELD TV App](https://github.com/svensons001/Firetraps-Shield-TV-App) — Android TV app for operating the ARM64 Alpine Linux VM; includes a permanent debug APK prerelease.
+
 ## Bitcoin CPU Mining — Demo video
 
 Short video clip showing the CPU-mining demo in operation (recorded on Dec 7, 2026).

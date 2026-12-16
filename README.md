@@ -32,19 +32,19 @@ These components are maintained and versioned in separate repositories.
 ### Android TV
 
 - [Firetraps SHIELD TV App](https://github.com/svensons001/Firetraps-Shield-TV-App) — Android TV app for operating the ARM64 Alpine Linux VM; includes a permanent debug APK prerelease.
-- [SHIELD BTC miner container (private)](https://github.com/svensons001/Shield-BTC-Miner-Container) — ARM64 Docker packaging for the BTC miner used by the SHIELD Firetraps Alpine VM; access is restricted.
+- [SHIELD BTC miner container](https://github.com/svensons001/Shield-BTC-Miner-Container) — ARM64 Docker packaging for the BTC miner used by the SHIELD Firetraps Alpine VM; access is restricted.
 
 ### Raspberry Pi
 
-- [BTCMiner Raspberry Container (private)](https://github.com/svensons001/BTCMiner-Raspberry-Container) — sanitized ARM64 Docker project reconstructed from a Raspberry Pi image; repository access is restricted.
+- [BTCMiner Raspberry Container](https://github.com/svensons001/BTCMiner-Raspberry-Container) — sanitized ARM64 Docker project reconstructed from a Raspberry Pi image; repository access is restricted.
 
 ### BTC Miner x86_64 Container
 
-- [BTC Miner x86_64 Container (private)](https://github.com/svensons001/BTCMiner-x86_64-Container) — single-service amd64 Docker deployment for the BTC Miner SV2 CPU miner; repository access is restricted.
+- [BTC Miner x86_64 Container](https://github.com/svensons001/BTCMiner-x86_64-Container) — single-service amd64 Docker deployment for the BTC Miner SV2 CPU miner; repository access is restricted.
 
 ### Android Mining App
 
-- [BTC Tool Miner (private)](https://github.com/svensons001/BTC_Tool_Miner) — experimental Android BTC miner app with ARMv7 and ARM64/x86_64 build targets; repository access is restricted.
+- [BTC Tool Miner](https://github.com/svensons001/BTC_Tool_Miner) — experimental Android BTC miner app with ARMv7 and ARM64/x86_64 build targets; repository access is restricted.
 
 ## Bitcoin CPU Mining — Demo video
 
@@ -59,7 +59,7 @@ Short video clip showing the CPU-mining demo in operation (recorded on Dec 7, 20
 
 ### Proxmox BTC Miner LXC Helper
 
-- [Proxmox BTC Miner Helper (private)](https://github.com/svensons001/proxmox-btcminer-helper) — Creates a clean Ubuntu LXC for the native miner and loopback-only dashboard; repository access is restricted.
+- [Proxmox BTC Miner Helper](https://github.com/svensons001/proxmox-btcminer-helper) — Creates a clean Ubuntu LXC for the native miner and loopback-only dashboard; repository access is restricted.
 
 
 ---

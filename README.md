@@ -38,6 +38,10 @@ These components are maintained and versioned in separate repositories.
 
 - [BTCMiner Raspberry Container (private)](https://github.com/svensons001/BTCMiner-Raspberry-Container) — sanitized ARM64 Docker project reconstructed from a Raspberry Pi image; repository access is restricted.
 
+### BTC Miner x86_64 Container
+
+- [BTC Miner x86_64 Container (private)](https://github.com/svensons001/BTCMiner-x86_64-Container) — single-service amd64 Docker deployment for the BTC Miner SV2 CPU miner; repository access is restricted.
+
 ## Bitcoin CPU Mining — Demo video
 
 Short video clip showing the CPU-mining demo in operation (recorded on Dec 7, 2026).

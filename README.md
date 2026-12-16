@@ -32,6 +32,7 @@ These components are maintained and versioned in separate repositories.
 ### Android TV
 
 - [Firetraps SHIELD TV App](https://github.com/svensons001/Firetraps-Shield-TV-App) — Android TV app for operating the ARM64 Alpine Linux VM; includes a permanent debug APK prerelease.
+- [SHIELD BTC miner container (private)](https://github.com/svensons001/Shield-BTC-Miner-Container) — ARM64 Docker packaging for the BTC miner used by the SHIELD Firetraps Alpine VM; access is restricted.
 
 ## Bitcoin CPU Mining — Demo video
 

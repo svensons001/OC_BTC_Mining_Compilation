@@ -45,6 +45,11 @@ Short video clip showing the CPU-mining demo in operation (recorded on Dec 7, 20
 [View or download the MP4 from the repository](./media/BTC_CPU_Mining_Reel_2026-12-07.mp4)
 
 
+### Proxmox BTC Miner LXC Helper
+
+- [Proxmox BTC Miner Helper (private)](https://github.com/svensons001/proxmox-btcminer-helper) — Creates a clean Ubuntu LXC for the native miner and loopback-only dashboard; repository access is restricted.
+
+
 ---
 
 *Under construction*

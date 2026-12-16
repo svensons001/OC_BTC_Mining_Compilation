@@ -33,7 +33,9 @@ These components are maintained and versioned in separate repositories.
 
 Der kurze Clip zeigt den CPU-Mining-Demonstrationslauf vom 07.12.2026.
 
-[▶ Video direkt im Browser abspielen](https://svensons001.github.io/OC_BTC_Mining_Compilation/)
+[![Bitcoin-CPU-Mining-Demo — Videovorschau](./media/BTC_CPU_Mining_Reel_2026-12-07-preview.jpg)](https://svensons001.github.io/OC_BTC_Mining_Compilation/)
+
+*Klicke auf das Vorschaubild, um den Clip abzuspielen.*
 
 [MP4-Datei im Repository öffnen oder herunterladen](./media/BTC_CPU_Mining_Reel_2026-12-07.mp4)
 

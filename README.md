@@ -29,15 +29,15 @@ These components are maintained and versioned in separate repositories.
 - [ElectrumX server container](https://github.com/svensons001/electrumx-server-container) — standalone deployment wrapper with upstream provenance and MIT license.
 - [ElectrumX dashboard fork](https://github.com/svensons001/electrumx-dashboard) — Sven's fork of [Mirobit/electrumx-dashboard](https://github.com/Mirobit/electrumx-dashboard).
 
-## Video-Funktionsnachweis: Bitcoin-CPU-Mining
+## Bitcoin CPU Mining — Demo video
 
-Der kurze Clip zeigt den CPU-Mining-Demonstrationslauf vom 07.12.2026.
+Short video clip showing the CPU-mining demo in operation (recorded on Dec 7, 2026).
 
 [![Bitcoin-CPU-Mining-Demo — Videovorschau](./media/BTC_CPU_Mining_Reel_2026-12-07-preview.jpg)](https://svensons001.github.io/OC_BTC_Mining_Compilation/)
 
-*Klicke auf das Vorschaubild, um den Clip abzuspielen.*
+*Click the preview image to play the video.*
 
-[MP4-Datei im Repository öffnen oder herunterladen](./media/BTC_CPU_Mining_Reel_2026-12-07.mp4)
+[View or download the MP4 from the repository](./media/BTC_CPU_Mining_Reel_2026-12-07.mp4)
 
 
 ---

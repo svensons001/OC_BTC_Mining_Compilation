@@ -43,5 +43,3 @@ Der kurze Clip zeigt den CPU-Mining-Demonstrationslauf vom 07.12.2026.
 ---
 
 *Under construction*
-
-<<<END_EXTERNAL_UNTRUSTED_CONTENT id="11b3c53583d6f7f4"

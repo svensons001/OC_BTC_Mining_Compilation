@@ -20,6 +20,10 @@ These components are maintained and versioned in separate repositories.
 
 - [Mempool container](https://github.com/svensons001/mempool-container) — neutral Docker Compose deployment template for the upstream Mempool visualizer, with a separate MIT-licensed wrapper and no production credentials or node data.
 
+### Stratum
+
+- [Stratum V1/V2 BTC Tools](https://github.com/svensons001/StratumV1-2-BTC-Tools) — four-service Stratum V2 deployment snapshot with separate Pool and JDC-Solo mining paths.
+
 ### ElectrumX
 
 - [ElectrumX server container](https://github.com/svensons001/electrumx-server-container) — standalone deployment wrapper with upstream provenance and MIT license.
@@ -28,3 +32,5 @@ These components are maintained and versioned in separate repositories.
 ---
 
 *Under construction*
+
+<<<END_EXTERNAL_UNTRUSTED_CONTENT id="11b3c53583d6f7f4"

@@ -42,6 +42,10 @@ These components are maintained and versioned in separate repositories.
 
 - [BTC Miner x86_64 Container (private)](https://github.com/svensons001/BTCMiner-x86_64-Container) — single-service amd64 Docker deployment for the BTC Miner SV2 CPU miner; repository access is restricted.
 
+### Android Mining App
+
+- [BTC Tool Miner (private)](https://github.com/svensons001/BTC_Tool_Miner) — experimental Android BTC miner app with ARMv7 and ARM64/x86_64 build targets; repository access is restricted.
+
 ## Bitcoin CPU Mining — Demo video
 
 Short video clip showing the CPU-mining demo in operation (recorded on Dec 7, 2026).

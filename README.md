@@ -1,4 +1,4 @@
-# OpenClaw BTC Mining Compilation
+# BTC Mining Compilation
 
 ## Related projects
 
